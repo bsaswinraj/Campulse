@@ -1,36 +1,253 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CAMPULSE
 
-## Getting Started
+### Unite the Separated
 
-First, run the development server:
+CAMPULSE is a centralized college event discovery and management platform designed to bring events from different college communities into one place.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Instead of students searching through WhatsApp groups, Instagram pages, posters, and separate registration links, CAMPULSE provides a single platform where students can discover events, view event details, register through official links, and keep track of their registered events.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📌 Table of Contents
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- [Overview](#-overview)
+- [Problem Statement](#-problem-statement)
+- [Our Solution](#-our-solution)
+- [Key Features](#-key-features)
+- [Workflow](#-workflow)
+- [Technology Stack](#-technology-stack)
+- [Project Structure](#-project-structure)
+- [Advantages](#-advantages)
+- [Future Scope](#-future-scope)
+- [Getting Started](#-getting-started)
+- [Project Contents](#-project-contents)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 🚀 Overview
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+College events are often organized by different communities such as:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- CSI
+- IEEE
+- GDG
+- IIC
+- IEDC
+- Other student communities
 
-## Deploy on Vercel
+However, information about these events is usually distributed across different platforms.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+CAMPULSE brings these events together into a centralized platform.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### CAMPULSE provides:
+
+- Centralized event discovery
+- Calendar-based event browsing
+- Student profiles
+- Community dashboards
+- Event management
+- External event registration
+- Registered-event tracking
+- Certificate access
+- Event poster management
+
+---
+
+## ❗ Problem Statement
+
+Students often miss or forget college events because event information is scattered across multiple communication channels.
+
+### Problems faced by students
+
+- Events are announced across different platforms
+- Registration links are difficult to track
+- Students may forget events they registered for
+- Event information becomes fragmented
+- Certificates can be difficult to locate later
+
+### Problems faced by communities
+
+- Difficult to reach the entire student population
+- Event promotion depends on multiple platforms
+- Information becomes fragmented
+- Managing event information repeatedly is inefficient
+
+---
+
+## 💡 Our Solution
+
+CAMPULSE acts as a centralized event hub for the entire college.
+
+Communities can publish their events on CAMPULSE, while students can discover and track those events from a single platform.
+
+The platform connects:
+
+**Communities → Events → Students**
+
+This creates a structured flow of information instead of scattered announcements.
+
+---
+
+## ✨ Key Features
+
+### 👨‍🎓 Student Features
+
+- Student account creation and login
+- Student profile
+- Browse college events
+- Calendar-based event discovery
+- View complete event details
+- Access official registration links
+- Track registered events
+- Separate upcoming and past events
+- Access certificates through community-provided links
+
+### 🏢 Community Features
+
+- Community account
+- Community profile
+- Community dashboard
+- Create events
+- Upload event posters
+- Edit upcoming events
+- Delete upcoming events
+- Add event coordinators
+- Add registration links
+- Add certificate access links
+
+### 📅 Event Management
+
+Each event can contain:
+
+- Event name
+- Description
+- Venue
+- Resource person
+- Date
+- Time
+- Event poster
+- Registration link
+- Coordinators
+- Certificate link
+
+---
+
+## 🔄 Workflow
+
+```text
+                    ┌─────────────────┐
+                    │     COMMUNITY   │
+                    └────────┬────────┘
+                             │
+                             ▼
+                    Create Event
+                             │
+                             ▼
+                    Add Event Details
+                             │
+                             ▼
+                    Upload Event Poster
+                             │
+                             ▼
+                    Publish Event
+                             │
+                             ▼
+              ┌──────────────────────────┐
+              │        CAMPULSE          │
+              │   Central Event Hub      │
+              └────────────┬─────────────┘
+                           │
+                           ▼
+                    Students Discover
+                           │
+                           ▼
+                    View Event Details
+                           │
+                           ▼
+                 Official Registration
+                           │
+                           ▼
+                 Event Saved in Profile
+                           │
+                           ▼
+                   Attend the Event
+                           │
+                           ▼
+                 Certificate Available
+
+
+🛠️ Technology Stack
+Frontend
+Next.js
+React
+TypeScript
+Tailwind CSS
+Backend
+Supabase
+Supabase Authentication
+Supabase Database
+Supabase Storage
+Database
+
+CAMPULSE uses a relational database to manage:
+
+Student profiles
+Community profiles
+Events
+Event registrations
+Storage
+
+Supabase Storage is used for event poster images.
+
+Deployment
+GitHub – Source code management
+Netlify – Deployment and hosting
+
+
+🏗️ Project Architecture
+
+                CAMPULSE
+                   │
+        ┌──────────┴──────────┐
+        │                     │
+     STUDENT              COMMUNITY
+        │                     │
+        ▼                     ▼
+ Student Profile       Community Dashboard
+        │                     │
+        │                     ▼
+        │                Create / Edit
+        │                   Events
+        │                     │
+        └──────────┬──────────┘
+                   ▼
+              SUPABASE
+                   │
+        ┌──────────┼──────────┐
+        ▼          ▼          ▼
+     Auth       Database    Storage
+
+
+🔐 Authentication & Authorization
+
+CAMPULSE uses Supabase Authentication.
+
+The application supports two primary roles:
+
+Student
+
+Students can:
+
+Discover events
+Register through official links
+Track registered events
+Access available certificates
+Community
+
+Communities can:
+
+Create events
+Manage their events
+Upload posters
+Update event information
+Provide certificate access
