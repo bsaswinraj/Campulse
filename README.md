@@ -134,7 +134,8 @@ Each event can contain:
 
 ## 🔄 Workflow
 
-```text
+'''text 
+
                     ┌─────────────────┐
                     │     COMMUNITY   │
                     └────────┬────────┘
@@ -174,7 +175,9 @@ Each event can contain:
                            │
                            ▼
                  Certificate Available
+'''
 
+---
 
 🛠️ Technology Stack
 Frontend
@@ -203,6 +206,8 @@ Deployment
 GitHub – Source code management
 Netlify – Deployment and hosting
 
+---
+
 
 🏗️ Project Architecture
 
@@ -228,6 +233,9 @@ Netlify – Deployment and hosting
      Auth       Database    Storage
 
 
+---
+
+
 🔐 Authentication & Authorization
 
 CAMPULSE uses Supabase Authentication.
@@ -251,3 +259,54 @@ Manage their events
 Upload posters
 Update event information
 Provide certificate access
+
+---
+⭐ Advantages
+For Students
+One place for college events
+Easier event discovery
+Less dependence on scattered announcements
+Better tracking of registered events
+Easier certificate access
+For Communities
+Centralized event publishing
+Better visibility among students
+Easier event management
+Less dependency on multiple announcement channels
+Structured event information
+For the Institution
+Organized event ecosystem
+Better communication
+Reduced information fragmentation
+Scalable platform for multiple communities
+🔮 Future Scope
+
+CAMPULSE can be expanded with:
+
+Event notifications
+Event reminders
+Event clash detection
+Personalized event recommendations
+Community analytics
+Attendance tracking
+Automated certificate generation
+Push notifications
+Mobile application
+AI-based event recommendations
+Institution-wide event analytics
+
+
+| Section       | Description                        |
+| ------------- | ---------------------------------- |
+| `/app`        | Application pages and routes       |
+| `/components` | Reusable UI components             |
+| `/lib`        | Supabase and utility configuration |
+| `/public`     | Static assets                      |
+| `README.md`   | Project documentation              |
+
+---
+
+🌐 Deployment
+
+CAMPULSE is deployed using Netlify.
+
