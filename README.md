@@ -14,7 +14,7 @@ A centralized college event discovery and management platform that connects stud
   <img src="https://img.shields.io/badge/EXPLORE_REPOSITORY-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repository"/>
 </a>
 &nbsp;
-<a href="https://campulse.vercel.app/">
+<a href="https://campulsecep.netlify.app/">
   <img src="https://img.shields.io/badge/LIVE_PLATFORM-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Platform"/>
 </a>
 
